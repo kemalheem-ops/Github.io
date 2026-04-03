@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buffalo Hill</title>
+
+  <style>
+    /* CSS Internal untuk Layout & Responsive */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #2c3e20;
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 85%;
+      margin: auto;
+      overflow: hidden;
+      padding: 20px 0;
+    }
+
+    section {
+      padding: 20px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .gallery img {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 8px;
+      margin: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f4f4f4;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 20px;
+    }
+
+    /* Responsivitas sederhana */
+    @media (max-width: 600px) {
+      nav ul li {
+        display: block;
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header id="home">
+  <h1>Buffal Hill</h1>
+  <nav>
+    <ul>
+      <a href="#tentang">Deskripsi</a>
+    <a href="#fasilitas">Fasilitas</a>
+    <a href="#itinerary">Itinerary</a>
+    <a href="#media">Media</a>
+    <a href="#harga">Tiket</a>
+    <a href="reservasi.html">Halaman Pesanan</a>
+    </ul>
+  </nav>
+</header>
+
+<main class="container">
+
+  <section id="about">
+    <h2>Tentang <em>Buffalo Hill</em></h2>
+    <p>
+      Buffalo Hill atau Tegal Munding adalah pengangonan kerbau di kawasan Gunung Kendang,
+      <strong>terkenal dengan hamparan rumput hijau dan berada di dataran tinggi.</strong>Dari Buffalo Hill, kamu bisa melihat Gunung Cikuray, lautan awan, lanskap kota Garut, dan sabana yang masih hijau nan asri.
+      
+    </p>
+    <p>
+      Visi kami adalah:
+      <mark>Menawarkan pengalaman menyatu dengan alam, menyajikan pemandangan sabana hijau, gunung, dan perbukitan untuk melepas penat, serta menjadi lokasi camping yang unik. </mark>
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Layanan dan Aktivitas Unggulan di Buffalo Hill:</h2>
+    <ul>
+      <li>Camping Ground & Sunrise View</li>
+      <li>Spot Foto Sabana Hijau (Savannah)</li>
+      <li>Hiking Ringan</li>
+      <li>City light</li>
+      <li>Sunrise&lautan awan</li>
+    </ul>
+  </section>
+
+  <section id="portfolio" class="gallery">
+    <h2>Portfolio Terkini</h2>
+    <div class="media-container">
+      <img src="https://image.popbela.com/post/20210505/36482333-2114423228599578-6989416223146508288-n-07a4f29dba4b014075e472810bb49bf0-19865f228122fab9b368c9f4ea3bcefa-2fbaa6cbd0acf7aa848b16fc22547c31.jpg?tr=w-1200,f-webp,q-75&width=1200&format=webp&quality=75"
+           alt="Foto gunung"
+           title="Sesi Foto Outdoor 2023">
+
+      <img src="https://static.promediateknologi.id/crop/0x0:0x0/0x0/webp/photo/p2/11/2024/09/21/Buffalo-Hill-Garut-destinasi-wisata-alam-menawan-di-Jawa-Barat-dengan-pemandangan-indah-cocok-untuk-camping-hiking-dan-menikmati-suasana-damai-467239988.jpg"
+           alt="Foto Media"
+           title="Produk Gadget">
+
+      <h3>Video Promosi</h3>
+<iframe
+  width="100%"
+  height="315"
+  src="https://www.youtube.com/embed/kFeQDVIjg4s?si=qqJBsw0Q8Ign4nLW"
+  title="Video Buffalo Hill Garut"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe>
+
+      <h3>Sampel Audio Podcast</h3>
+      <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung tag audio.
+      </audio>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Daftar Harga Paket</h2>
+    <!-- tabel harga (tidak terlihat lengkap pada gambar) -->
+  </section>
+
+</main>
+
+</footer>
+
+<table>
+    <thead>
+        <tr>
+            <th>Tiket</th>
+            <th>Durasi</th>
+            <th>Harga</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Tiket Masuk</td>
+            <td>2 Jam</td>
+            <td>Rp.10.000-20.000/org</td>
+        </tr>
+        <tr>
+            <td>Parkir motor </td>
+            <td>-</td>
+            <td>Rp.5.000</td>
+          </tr>
+          <tr>
+            
+            <td>Parkir mobil </td>
+            <td>-</td>
+            <td>Rp.10.000</td>
+          </tr>
+          <tr>
+          
+            <td>Camping </td>
+            <td>-</td>
+            <td>Disediakan dengan
+            biaya tambahan</td>
+                  
+            
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            </td>
+            <td></td>
+        </tr>
+    </tfoot>
+</table>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2023 Buafflo Hill.</p>
+    <p>Hubungi kami di:
+        <a href="mailto: buffalo hill" style="color: yellow;">
+            info@buffalo hill
